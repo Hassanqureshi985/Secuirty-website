@@ -1,0 +1,39 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Montserrat:wght@300;400;700;900&display=swap');
+
+@theme {
+  --font-sans: "Montserrat", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", serif;
+  
+  --color-brand-primary: #080808;
+  --color-brand-accent: #E11D48;
+  --color-brand-gold: #D4AF37;
+  --color-brand-surface: rgba(255, 255, 255, 0.03);
+}
+
+@layer base {
+  body {
+    @apply font-sans bg-[#080808] text-white antialiased;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-serif font-black tracking-tight text-white;
+  }
+}
+
+.bold-outline {
+  -webkit-text-stroke: 1px rgba(255, 255, 255, 0.3);
+  color: transparent;
+}
+
+.service-card {
+  @apply border-l-4 border-rose-600 bg-white/5 p-4 transition-all hover:bg-white/10;
+}
+
+.nav-number {
+  @apply text-[10px] font-black uppercase tracking-widest text-rose-600 mr-2;
+}
+
+.text-gradient {
+  @apply bg-clip-text text-transparent bg-gradient-to-r from-white to-gray-500;
+}
